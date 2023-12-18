@@ -10,3 +10,7 @@ To cater to both stakeholder groups, this wiki will be divided into two main sec
 * :computer: Developer Perspective
 
 # General Info
+
+* [Using the BHoM](https://github.com/BHoM/documentation/wiki/Using-the-BHoM#key-concept)
+* [Structural Conventions.](https://github.com/BHoM/documentation/wiki/BHoM-Structural-Conventions)
+* [Structural Adapters](https://github.com/BHoM/documentation/wiki/Structural-Adapters)
