@@ -17,6 +17,7 @@ Open RFEM6. Open the tab 'Options>Program Options & Settigs'
 </div>
 
 The following window pops up. Under the tab 'Options' at the very buttom you so see the section 'WebService'. Please hit 'Start the sever atumatically with the application' and apply the change. 
+
 :warning: This step might require admin rights on your machine :warning:  
 
 
