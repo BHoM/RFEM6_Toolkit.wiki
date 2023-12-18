@@ -13,7 +13,7 @@ At this stage the RFEM6_Toolkit is only available within the BHoM alpha version,
 Open RFEM6. Open the tab 'Options>Program Options & Settigs'
 
 <div style="text-align:center">
-    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/4431a35b-9b07-49f4-a211-ab9110b0fb4f" width="500">
+    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/4431a35b-9b07-49f4-a211-ab9110b0fb4f" width="300">
 </div>
 
 The following window pops up. Under the tab 'Options' at the very buttom you so see the section 'WebService'. Please hit 'Start the sever atumatically with the application' and apply the change. 
@@ -22,5 +22,5 @@ The following window pops up. Under the tab 'Options' at the very buttom you so 
 
 
 <div style="text-align:center">
-    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/12960917-c91b-4ee6-9378-4369dbf0ac1d" width="500">
+    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/12960917-c91b-4ee6-9378-4369dbf0ac1d" width="800">
 </div>
