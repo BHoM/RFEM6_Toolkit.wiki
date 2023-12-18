@@ -1,9 +1,12 @@
 # Welcome!
 
-Welcome to the wiki for the RFEM6_Tookit, which is part of the BHoM ecosystem! 
-This wiki is aming for to to give guidance to potentiall users who would like to use the RFEM6_Tookit in practice as well as people who are intersted in the further developing features to the RFEM6_toolkit. 
-In order to target both Stakeholder groups this wiki will be roughly be split up into two sections. 
-* User Perspektive
-* Developer Perspektive. 
+Welcome to the wiki for the RFEM6_Toolkit, which is part of the BHoM ecosystem!
+
+This wiki aims to provide guidance for potential users who wish to use the RFEM6_Toolkit in practice, as well as for those interested in further developing features for the RFEM6_Toolkit.
+
+To cater to both stakeholder groups, this wiki will be divided into two main sections:
+
+1. User Perspective
+2. Developer Perspective
 
 # General Info
