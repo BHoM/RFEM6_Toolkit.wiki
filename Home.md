@@ -6,7 +6,7 @@ This wiki aims to provide guidance for potential users who wish to use the RFEM6
 
 To cater to both stakeholder groups, this wiki will be divided into two main sections:
 
-* :triangular_ruler: User Perspective 
+* :triangular_ruler: [User Perspective](https://github.com/BHoM/RFEM6_Toolkit/wiki/User-Perspective)
 * :computer: Developer Perspective
 
 # General Info
