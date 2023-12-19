@@ -15,9 +15,9 @@
 | Sematic |BHoM type | RFEM type | Notes | Implementation |
 |:---|:---|:---|:---|:---|
 | Nodal Support| Constraint6DOF| Nodal Support| Can Only be Pushed in combination with a node push | <ul><li>[x] Create</li><li>[x] Read | 
-| Line Support| Constraint6DOF| Line Support | Curve + Constraint | <ul><li>[x] Create</li><li>[x] Read  | 
+| Line Support| Constraint6DOF| Line Support | Can Only be Pushed in combination with a Edge push | <ul><li>[x] Create</li><li>[x] Read  | 
 | Surface Support| Constraint6DOF | Surface Support|  | <ul><li>[ ] Create</li><li>[ ] Read   | 
-| Hinges| Constraint6DOF| Hinge| Curve + Constraint | <ul><li>[x] Create</li><li>[x] Read   | 
+| Hinges| Constraint6DOF| Hinge| Can Only be Pushed in combination with a Bar push | <ul><li>[x] Create</li><li>[x] Read   | 
 
 ## Properties
 
