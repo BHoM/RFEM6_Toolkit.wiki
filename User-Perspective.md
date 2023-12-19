@@ -42,7 +42,7 @@ In the following sections, the objects covered are classified into two different
 
 
 <div style="text-align:center">
-    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/b72006f4-dfe7-4005-a62e-27e1f7f888f8" width="800">
+    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/b72006f4-dfe7-4005-a62e-27e1f7f888f8" width="900">
 </div>
 
 ### Nodes + Nodal Supports
