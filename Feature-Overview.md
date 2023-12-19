@@ -15,7 +15,7 @@
 | Sematic |BHoM type | RFEM type | Notes | Implementation |
 |:---|:---|:---|:---|:---|
 | Section Properties| ISectionProperty| Section| | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| Surface Properties| ISurfaceProperty| Thickness| | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></u
+| Surface Properties| ISurfaceProperty| Thickness| | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></u> |
 
 # Loading
 
