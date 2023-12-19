@@ -15,6 +15,10 @@ To cater to both stakeholder groups, this wiki will be divided into two main sec
 * :triangular_ruler: [User Perspective](https://github.com/BHoM/RFEM6_Toolkit/wiki/User-Perspective)
 * :computer: [Developer Perspective](https://github.com/BHoM/RFEM6_Toolkit/wiki/Developer-Perspective)
 
+If you are just interested in the current stage development stage you can find a brief overview here: 
+
+* :camera: [Feature Overview](https://github.com/BHoM/RFEM6_Toolkit/wiki/Feature-Overview)
+
 # General Info
 
 * [Using the BHoM](https://github.com/BHoM/documentation/wiki/Using-the-BHoM#key-concept)
