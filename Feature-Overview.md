@@ -1,6 +1,6 @@
-## Geometry + Properties
+# Geometry + Properties
 
-# Geometry
+## Geometry
 
 | Sematic |BHoM type | RFEM type | Notes | Implementation |
 |:---|:---|:---|:---|:---|
