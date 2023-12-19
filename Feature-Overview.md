@@ -16,7 +16,7 @@
 |:---|:---|:---|:---|:---|
 | Nodal Support| Constraint6DOF| NodalSupport| Can Only be Pushed in combination with a node push | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | Line Support| Edge | Line | Curve + Constraint | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| Area Support| Edge | Line | Curve + Constraint | <ul><li>[] Create</li><li>[] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Area Support| Edge | Line | Curve + Constraint | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | Hinges| Edge | Line | Curve + Constraint | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 ## Properties
