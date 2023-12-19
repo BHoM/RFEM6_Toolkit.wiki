@@ -4,7 +4,7 @@
 
 | Sematic |BHoM type | RFEM type | Notes | Implementation |
 |:---|:---|:---|:---|:---|
-| Node | Node | Point | Point + Constraint | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Node | Node | Point | Point + Constraint | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ]  | 
 | Edge | Edge | Line | Curve + Constraint | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | Member| Bar  | Member | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | Panel| Panel| Surface | Plane Surface| <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
