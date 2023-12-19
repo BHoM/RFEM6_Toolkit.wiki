@@ -30,7 +30,7 @@ The following window will appear. Under the 'Options' tab at the very bottom, yo
 
 # Current Capabilities 
 
-This section aims to offer an overview of the RFEM6_Toolkit's current capabilities, supported objects/types, and limitations, and to potentially share some useful tips and tricks for using the RFEM6_Toolkit 💡. For a brief overview of its current stage of development, please see [here](https://github.com/BHoM/RFEM6_Toolkit/wiki/Feature-Overview).
+This section aims give an overview of the RFEM6_Toolkit's current capabilities, supported objects/types, and limitations, and to potentially share some useful tips and tricks for using the RFEM6_Toolkit 💡. For a brief overview of its current stage of development, please see [here](https://github.com/BHoM/RFEM6_Toolkit/wiki/Feature-Overview).
 
 ## Pushing/Pulling Geometry
 
