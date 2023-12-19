@@ -9,7 +9,7 @@ This wiki is designed to guide potential users who wish to utilize the RFEM6_Too
 
 To cater to both stakeholder groups, this wiki will be divided into two main sections:
 
-* :triangular_ruler: [User Perspective](https://github.com/BHoM/RFEM6_Toolkit/wiki/User-Perspective)
+* :hammer: [User Perspective](https://github.com/BHoM/RFEM6_Toolkit/wiki/User-Perspective)
 * :computer: [Developer Perspective](https://github.com/BHoM/RFEM6_Toolkit/wiki/Developer-Perspective)
 
 If you are just interested in the current stage development stage you can find a brief overview here: 
