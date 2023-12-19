@@ -39,6 +39,8 @@ In the following sections, the objects covered are classified into two different
 ## Pushing/Pulling Geometry
 
 ### Nodes + Nodal Supports
+hen transferring points from BHoM into RFEM6, the appropriate BHoM object to use is 'Nodes.' Nodes in BHoM not only contain attributes that describe geometrical properties but also an attribute for Nodal Support. The input support is received from an object of the type 'Constraint6DOF' (see image below).
+![image](https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/0cd90f95-5376-4dc9-ad5d-bdd2932b48b8)
 
 ### Edges + Line Supports
 
