@@ -17,7 +17,7 @@ The installation itself is quite straightforward. If open, please close all Exce
 Open RFEM6. Navigate to 'Options' > 'Program Options & Settings'.
 
 <div style="text-align:center">
-    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/4431a35b-9b07-49f4-a211-ab9110b0fb4f" width="300">
+    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/4431a35b-9b07-49f4-a211-ab9110b0fb4f" width="600">
 </div>
 
 
