@@ -1,10 +1,11 @@
 # Welcome!
 
+
 Welcome to the wiki for the RFEM6_Toolkit!
 
-The RFEM6_Toolkit is part of the BHoM ecosystem is basically an interface, which in BHoM are also referred to as Adapters, between the BHoM and the structural software [RFEM6](https://www.dlubal.com/de/produkte/fem-statik-software-rfem/was-ist-rfem).
+The RFEM6_Toolkit, a vital part of the BHoM ecosystem, serves as an interface, or Adapter, between BHoM and the structural software [RFEM6](https://www.dlubal.com/de/produkte/fem-statik-software-rfem/was-ist-rfem). Employing Rhino Grasshopper as its user interface, BHoM enables users to develop their models parametrically in Grasshopper, taking advantage of its extensive range of features, and to seamlessly transfer geometry into RFEM6.
 
-This wiki aims to provide guidance for potential users who wish to use the RFEM6_Toolkit in practice, as well as for those interested in further developing features for the RFEM6_Toolkit.
+This wiki is designed to guide potential users who wish to utilize the RFEM6_Toolkit in practical applications, as well as those interested in contributing to the development of new features for the RFEM6_Toolkit
 
 To cater to both stakeholder groups, this wiki will be divided into two main sections:
 
