@@ -20,6 +20,12 @@
 
 # Loading
 
+## Load Case
+| Sematic |BHoM type | RFEM type | Notes | Implementation |
+|:---|:---|:---|:---|:---|
+| Load Case| Loadcase | Load Case| Comparing the BHoM LC with the RFEM6 LC ther is not 1:1 relationship between them. Users should be carfull when pushing Load case when it comes to imposed or snow loads.    | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+
+## Loads
 | Sematic |BHoM type | RFEM type | Notes | Implementation |
 |:---|:---|:---|:---|:---|
 | Nodal Load| NodalLoad| Nodal Load| | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
