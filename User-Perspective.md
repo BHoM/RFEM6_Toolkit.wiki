@@ -17,7 +17,7 @@ The installation itself is quite straightforward. If open, please close all Exce
 Open RFEM6. Navigate to 'Options' > 'Program Options & Settings'.
 
 <div style="text-align:center">
-    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/4431a35b-9b07-49f4-a211-ab9110b0fb4f" width="600">
+    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/4431a35b-9b07-49f4-a211-ab9110b0fb4f" width="300">
 </div>
 
 
@@ -42,7 +42,7 @@ In the following sections, the objects covered are classified into two different
 
 
 <div style="text-align:center">
-    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/b72006f4-dfe7-4005-a62e-27e1f7f888f8" width="500">
+    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/b72006f4-dfe7-4005-a62e-27e1f7f888f8" width="600">
 </div>
 
 ### Nodes + Nodal Supports
