@@ -69,8 +69,10 @@ When preparing a panel for pushing into RFEM6, this can be achieved by first def
 
 In cases where the Panel outlines should be reinforced with Line support, Edges defined by curves matching the Panel outlines need to be established and equipped with the desired support(see [here](https://github.com/BHoM/RFEM6_Toolkit/wiki/User-Perspective#edges--line-supports)).
 
-![image](https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/7777242e-0283-48d5-8074-ee6c63cb24ae)
 
+<div style="text-align:center">
+    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/7777242e-0283-48d5-8074-ee6c63cb24ae" width="500">
+</div>
 
 
 ## Pushing/Pulling Loading
