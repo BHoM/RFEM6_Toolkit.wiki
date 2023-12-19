@@ -30,6 +30,9 @@ The following window will appear. Under the 'Options' tab at the very bottom, yo
 
 # Current Capabilities 
 
+## Pushing/Pulling Geometry
+
+## Pushing/Pulling Loads
 
 # General Workflow
 
