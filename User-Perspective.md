@@ -65,6 +65,13 @@ The transfer of lines into RFEM6 requires the use of BHoM objects of the type 'E
 ### Bar + Hinge + Nodal Support
 
 ### Panel + Opening + Line Support
+When preparing a panel for pushing into RFEM6, this can be achieved by first defining its outlines. The 'property' parameter, which is an object itself, must also be defined. Currently, only properties of the 'ConstantThickness' type are supported. These properties additionally require a numerical value to define the panel thickness, as well as a material. It is possible to use a predefined BHoM dataset of different materials, although currently, only Concrete and Steel of different grades are supported.
+
+In cases where the Panel outlines should be reinforced with Line support, Edges defined by curves matching the Panel outlines need to be established and equipped with the desired support(see [here](https://github.com/BHoM/RFEM6_Toolkit/wiki/User-Perspective#edges--line-supports)).
+
+![image](https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/7777242e-0283-48d5-8074-ee6c63cb24ae)
+
+
 
 ## Pushing/Pulling Loading
 
