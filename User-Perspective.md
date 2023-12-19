@@ -6,7 +6,7 @@ Before starting to use the RFEM6_toolkit, a little preparation is required.
 
 2. Prepare RFEM6
 
-:warning: To effectively use the RFEM6_Toolkit, it is crucial to have access to both an RFEM6 license and a [WebService and API license](WebService and API license). While it is possible to access the RFEM6 API to a certain extent with just a valid RFEM6 license, this would significantly limit the user in terms of the actions they can perform and the quantity of elements that can be pushed into RFEM6. :warning:
+:warning: To effectively use the RFEM6_Toolkit, it is crucial to have access to both an RFEM6 license and a [WebService and API license](https://www.dlubal.com/en/solutions/online-services/webservice-and-api). While it is possible to access the RFEM6 API to a certain extent with just a valid RFEM6 license, this would significantly limit the user in terms of the actions they can perform and the quantity of elements that can be pushed into RFEM6. :warning:
 
 ## BHoM Installation
 At this stage, the RFEM6_Toolkit is only available within the BHoM alpha version, which is only accessible internally at BH. To ensure that the RFEM6_Toolkit is available in your BHoM version, please make sure you are on the BHoM alpha version **231218_BuroHappold_BHoM_v7.0.alpha** or later. However, the RFEM6_Toolkit will presumably also be available within the BHoM beta version and will be freely available to those outside of BH by the end of February or beginning of March 2024.
