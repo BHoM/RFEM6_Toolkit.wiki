@@ -40,8 +40,11 @@ In the following sections, the objects covered are classified into two different
 
 ### Nodes + Nodal Supports
 
-## Pushing/Pulling Loads
+### Edges + Line Supports
 
+### Bar + Hinge + Nodal Support
+
+### Panel + Opening + Line Support
 
 # General Workflow
 
