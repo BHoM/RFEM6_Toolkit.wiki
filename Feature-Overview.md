@@ -32,12 +32,12 @@
 ## Load Case
 | Sematic |BHoM type | RFEM type | Notes | Implementation |
 |:---|:---|:---|:---|:---|
-| Load Case| Loadcase | Load Case| Comparing the BHoM LC with the RFEM6 LC ther is not 1:1 relationship between them. Users should be carfull when pushing Load case when it comes to imposed or snow loads.    | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Load Case| Loadcase | Load Case| Comparing the BHoM LC with the RFEM6 LC ther is not 1:1 relationship between them. Users should be carfull when pushing Load case when it comes to imposed or snow loads.    | <ul><li>[x] Create</li><li>[x] Read  | 
 
 ## Loads
 | Sematic |BHoM type | RFEM type | Notes | Implementation |
 |:---|:---|:---|:---|:---|
-| Nodal Load| NodalLoad| Nodal Load| | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| Line Load| GeometricalLineLoad | Free/Line Load| | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-|Bar Load| BarUniformlyDistributedLoad| Member Load| Applied loads need to be either in X,Y or Z direction | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></u> |
-| Area Load| AreaUniformlyDistributedLoad| Surface Load| | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Nodal Load| NodalLoad| Nodal Load| | <ul><li>[x] Create</li><li>[x] Read   | 
+| Line Load| GeometricalLineLoad | Free/Line Load| | <ul><li>[x] Create</li><li>[x] Read   | 
+|Bar Load| BarUniformlyDistributedLoad| Member Load| Applied loads need to be either in X,Y or Z direction | <ul><li>[x] Create</li><li>[x] Read  |
+| Area Load| AreaUniformlyDistributedLoad| Surface Load| | <ul><li>[x] Create</li><li>[x] Read   | 
