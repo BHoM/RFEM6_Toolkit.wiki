@@ -2,7 +2,7 @@
 
 Welcome to the wiki for the RFEM6_Toolkit!
 
-The RFEM6_Toolkit is part of the BHoM ecosystem is basically and can be seen as an interface, which in BHoM are also referred to as Adapters, between the BHoM and the structural software [RFEM6](https://www.dlubal.com/de/produkte/fem-statik-software-rfem/was-ist-rfem).
+The RFEM6_Toolkit is part of the BHoM ecosystem is basically an interface, which in BHoM are also referred to as Adapters, between the BHoM and the structural software [RFEM6](https://www.dlubal.com/de/produkte/fem-statik-software-rfem/was-ist-rfem).
 
 This wiki aims to provide guidance for potential users who wish to use the RFEM6_Toolkit in practice, as well as for those interested in further developing features for the RFEM6_Toolkit.
 
