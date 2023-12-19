@@ -1,4 +1,4 @@
-# Geometry + Properties
+# Geometry + Constraints + Properties
 
 ## Geometry
 
@@ -9,6 +9,15 @@
 | Member| Bar  | Member | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | Panel| Panel| Surface | Plane Surface| <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | Opening| Opening  | Opening | Opening of Panels| <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+
+## Constraints 
+
+| Sematic |BHoM type | RFEM type | Notes | Implementation |
+|:---|:---|:---|:---|:---|
+| Nodal Support| Constraint6DOF| NodalSupport| Can Only be Pushed in combination with a node push | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Line Support| Edge | Line | Curve + Constraint | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Area Support| Edge | Line | Curve + Constraint | <ul><li>[] Create</li><li>[] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Hinges| Edge | Line | Curve + Constraint | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 ## Properties
 
