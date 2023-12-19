@@ -27,3 +27,13 @@ The following window will appear. Under the 'Options' tab at the very bottom, yo
 <div style="text-align:center">
     <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/12960917-c91b-4ee6-9378-4369dbf0ac1d" width="800">
 </div>
+
+# Current Capabilities 
+
+
+# General Workflow
+
+## One Stage VS Two Stage Push
+
+
+
