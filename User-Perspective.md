@@ -32,7 +32,7 @@ The following window will appear. Under the 'Options' tab at the very bottom, yo
 
 This section aims give an overview of the RFEM6_Toolkit's current capabilities, supported objects/types, and limitations, and to potentially share some useful tips and tricks for using the RFEM6_Toolkit 💡. For a brief overview of its current stage of development, please see [here](https://github.com/BHoM/RFEM6_Toolkit/wiki/Feature-Overview).
 
-In the following sections, the covered objects are classified into two different categories. The first category is Geometry, which includes geometrical features such as Nodes, Edges, and Members, as well as Properties necessary for defining these elements (Materials, Sections, Surface Properties), and Constraints.
+In the following sections, the objects covered are classified into two different categories. The first category is Geometry, which includes geometrical features such as Nodes, Edges, and Members, along with the Properties necessary for defining these elements (Materials, Sections, Surface Properties), and Constraints (e.g., Nodal Supports, Line Support).
 
 ## Pushing/Pulling Geometry
 
