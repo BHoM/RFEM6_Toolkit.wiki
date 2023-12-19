@@ -38,6 +38,8 @@ In the following sections, the objects covered are classified into two different
 
 ## Pushing/Pulling Geometry
 
+### Nodes + Nodal Supports
+
 ## Pushing/Pulling Loads
 
 
