@@ -79,7 +79,8 @@ In cases where the Panel outlines should be reinforced with Line support, Edges 
 
 ### Two Stage Push
 
-
+When pushing loads from BHoM into RFEM6, it's important to follow a specific pattern, slightly different from the standard push process, to ensure successful execution. This method can be referred to as a 'two-stage push', meaning that the push process is divided into two distinct stages. The first stage involves pushing geometric features, as discussed above. The second stage deals with pushing various Load Cases and Loads. An example of this two-stage push is illustrated in the image below. It's crucial to ensure that the first push always includes the geometry intended for RFEM6.
+  
 <div style="text-align:center">
     <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/a0e2afcb-a5f0-4630-b728-5638b7b8b36b" width="1000">
 </div>
