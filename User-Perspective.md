@@ -87,7 +87,14 @@ When Pushing Loads into RFEM6 pushing Load Cases is a very important feature. Ho
 ![image](https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/ad8cba8f-b859-4a3a-afe9-1bdc27370609)
 
 Below you a table with the matching Loadcases between BHoM and RFEM6 can be found. 
-
+| Left List (LoadNature) | Right List (Category) | Correspondence |
+| ---------------------- | --------------------- | -------------- |
+| Dead                   | Permanent             | Exact match    |
+| SuperDead              | Imposed loads - A     | First option   |
+| Live                   | Imposed loads - B     | First option   |
+| Wind                   | Imposed loads - C     | First option   |
+| Seismic                | Imposed loads - D     | First option   |
+| Temperature            | Imposed loads - E     | First option   |
 
 
 ### Point Load
