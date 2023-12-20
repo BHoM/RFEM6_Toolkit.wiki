@@ -162,7 +162,11 @@ After assembling all components as illustrated below, the resulting IBHoMObject 
 
 ### Area Load
 
-#### test
+<img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/cecc9845-2b7d-4bc1-90dd-ba69e82dbd7e" width="500">
+
+<img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/515ec6a0-4bc0-41bd-b098-ec1bd9ef28a8" width="500">
+
+
 
 # Good to know 💡
 
