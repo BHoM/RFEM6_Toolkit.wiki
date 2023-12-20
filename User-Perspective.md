@@ -150,8 +150,15 @@ Below are two examples of pushed Line Loads: one with a trapezoidal load and one
 <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/ccc1154d-e249-4814-807f-1086cea3be15" width="350">
 <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/bb55074a-c96e-4f48-af8f-7f621a27b5bd" width="350">
 
-#### Add Fragnent to GeometricalLineLoad
-<img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/d9a42583-c0c4-4f7c-9591-8da4c433b1e3" width="350">
+#### Add Fragment to GeometricalLineLoad
+
+Since BHoM does not inherently have classes that represent the concept of a free line load or distinguish between line loads and free line loads, it was necessary to introduce additional information into the 'GeometricalLineLoad'. This additional information allows for the distinction between the two types of line loads (free and non-free). This distinction has been achieved by defining a Class and Enum, which now must be added to the initial 'GeometricalLineLoad' to enable users to define both types of line loads.
+
+An example of how this can be done is shown in the image below. In addition to the 'GeometricalLineLoad', the user will need three additional BHoM components: an 'AddFragment' component, an 'RFEM6GeometricalLineLoadTypes' component, and an Enum of type 'GeometricalLineLoadTypesEnum'. To locate these components, it is recommended to use the BHoM browsing option (press Shift+Ctrl+B).
+
+After assembling all components as illustrated below, the resulting IBHoMObject represents the modified 'GeometricalLineLoad' and can, if modeled correctly, be pushed into RFEM6.
+
+<img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/d9a42583-c0c4-4f7c-9591-8da4c433b1e3" width="500">
 
 ### Area Load
 
