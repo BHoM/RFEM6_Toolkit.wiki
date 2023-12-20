@@ -90,11 +90,14 @@ Below you a table with the matching Loadcases between BHoM and RFEM6 can be foun
 | Left List (LoadNature) | Right List (Category) | Correspondence |
 | ---------------------- | --------------------- | -------------- |
 | Dead                   | Permanent             | Exact match    |
-| SuperDead              | Imposed loads - A     | First option   |
-| Live                   | Imposed loads - B     | First option   |
-| Wind                   | Imposed loads - C     | First option   |
-| Seismic                | Imposed loads - D     | First option   |
-| Temperature            | Imposed loads - E     | First option   |
+| SuperDead              | Permanent/Imposed     | Exact match    |
+| Live                   | Imposed loads - A     | First option   |
+| Wind                   | Wind                  | Exact match    |
+| Seismic                | Seismic Action        | Exact match    |
+| Temperature            | Temperature(non Fire) | Exact match    |
+| Snow                   | Finnland, Iceland...  | First option   |
+| Accidental             | Accidental Action     | Exact match    |
+| Prestress              | Prestress             | Exact match   |
 
 
 ### Point Load
