@@ -132,7 +132,7 @@ Upon closer examination of the definition of a Bar Load, which in BHoM is called
 ### Line Load
 In RFEM6 atleas two kinds of Line Loads are defined. 'Line Loads' and 'Free Line Loads'. However, both types are always applied on atleas one Panel( or a line of a panel). 
 
-#### Line Load (Non Free)
+#### Free Line Loads
 The image below does illustrate the definition of a Free Line Load. The corresponding BHoM component representing Line Loads (Free or non Free) is the 'GeometricalLineLoad'. In case of Line Load the RFEM6_Toolkit does support Trapezoidalshaped loads (here ForceA and ForceB, or Moment differ in magnitude). As with the Bar Load Also here Force or Moment vecotrs should always be parallel to the x,y or z axis. Also Moments and Vectors should not be blended into the same 'GeometricalLineLoad'. Note that the 'GeometricalLineLoad' also does require an input objets. This is 'BHoMGroup' fo type 'IAreaElement'(**Note**: Not Type Panel!!!) and represent the Panels on which the Load will be placed. This input is not mandatory. In case it objects are not defined the load will sipmly be defined on all panels. In generell it is reccomended always to define the corresponding Panels.   
 
 <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/a9de9714-357f-4649-a040-801d5a5d7c00" width="500">
@@ -140,7 +140,8 @@ The image below does illustrate the definition of a Free Line Load. The correspo
 
 Note in in order to work with GeometricalLineLoads in combination with the RFEM6_Toolkit it is necessary to apply an Fragment toe the Line Load please see [here](https://github.com/BHoM/RFEM6_Toolkit/wiki/User-Perspective#add-fragnent-to-geometricallineload). 
 
-#### Free Line Loads
+#### Line Load (Non Free)
+![image](https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/ccc1154d-e249-4814-807f-1086cea3be15)
 
 #### Add Fragnent to GeometricalLineLoad
 <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/d9a42583-c0c4-4f7c-9591-8da4c433b1e3" width="350">
