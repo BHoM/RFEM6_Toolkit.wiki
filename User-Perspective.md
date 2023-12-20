@@ -143,6 +143,7 @@ Note in in order to work with GeometricalLineLoads in combination with the RFEM6
 #### Free Line Loads
 
 #### Add Fragnent to GeometricalLineLoad
+<img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/d9a42583-c0c4-4f7c-9591-8da4c433b1e3" width="350">
 
 ### Area Load
 
