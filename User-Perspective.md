@@ -138,10 +138,11 @@ The image below does illustrate the definition of a Free Line Load. The correspo
 <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/a9de9714-357f-4649-a040-801d5a5d7c00" width="500">
 <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/f630923d-0ab6-42d1-9db9-f8abc3ec5fc3" width="350">
 
+Note in in order to work with GeometricalLineLoads in combination with the RFEM6_Toolkit it is necessary to apply an Fragment toe the Line Load please see here. 
 
 #### Free Line Loads
 
-
+#### Add Fragnent to GeometricalLineLoad
 
 ### Area Load
 
