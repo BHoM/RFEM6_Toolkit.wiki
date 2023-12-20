@@ -140,7 +140,7 @@ In RFEM6 atleas two kinds of Line Loads are defined. 'Line Loads' and 'Free Line
 
 #### test
 
-# Good to know
+# Good to know 💡
 
 ## Summary Load Features
 ## About BHoM Class Names
