@@ -184,15 +184,16 @@ Ass it is easy to lose track of the differnt specific features of the differnt L
 | Line Load   | ✗          | ✓          | ✓             | ✓           | ✓              |
 | Area Load   | ✗*          | ✓†            | ✗             | ✓           | ✗              |
 
-- ** *  **: [Additional info about Point Load...]
-- ** †  **: [Additional info about Bar Load...]
+-  *  : [Area Load only allows Forces and does not support Moments]
+-  †  : [AArea Load only permits force vectors to be parallel to the Z-axis.]
 
 ## About BHoM Class Names
-As the namein for the differnt classes for geometry can bet a little confusing this table can help you keep track of the nameing. The row 'Semantic' is supposed to give information about the rows contend while the maintaining cells give the BHoM Class which has been used to define this Object or what the 
-correspoinding RFEM6 Type might be.   
+Since the naming conventions for different geometry classes can sometimes be confusing, this table [here](https://github.com/BHoM/RFEM6_Toolkit/wiki/Feature-Overview) is designed, among other purposes, to help you keep track of them. The 'Semantic' row provides information about the content of each row, while the adjacent cells indicate the BHoM Class used to define each object, or the corresponding RFEM6 Type.
 
 ## General
+There are usually multiple ways to define objects in BHoM. For example, most objects can typically be created either by using a class constructor or an engine method. It's important to understand that all the definitions discussed here are not the absolute truth. Typically, you will have numerous options for defining different geometrical, load, or any other type of object within BHoM.
 
+An example file, which includes the examples discussed here, will be provided in the near future!
 
 
 
