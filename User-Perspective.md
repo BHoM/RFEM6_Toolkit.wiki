@@ -166,9 +166,9 @@ The definition of area loads in BHoM is accomplished using the class 'AreaUnifor
 
 An example of a setup for an 'AreaUniformlyDistributedLoad' is shown in the image below. The setup appears very similar to previous load definitions. The pressure is a vector (currently, only vectors in the Z direction are supported). Load cases and objects are defined as previously seen, using a BHoMGroup of type 'IAreaElement'. The 'Axis' input can be ignored. The pushing of area loads can be performed as either projected or non-projected loads using a toggle button.
 
-<img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/cecc9845-2b7d-4bc1-90dd-ba69e82dbd7e" width="500">
+<img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/cecc9845-2b7d-4bc1-90dd-ba69e82dbd7e" width="400">
 
-<img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/515ec6a0-4bc0-41bd-b098-ec1bd9ef28a8" width="500">
+<img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/515ec6a0-4bc0-41bd-b098-ec1bd9ef28a8" width="400">
 
 
 
