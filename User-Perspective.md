@@ -40,7 +40,7 @@ In the following sections, the objects covered are classified into two different
 
 ### Push/Pull Process
 
-or both actions, an adapter is required; in this case, the RFEM6 Adapter. When performing a push, an additional push component is needed, whereas a pull operation requires a pull component. An example of a setup for both push and pull operations is illustrated below. The geometry intended for pushing should be input into the 'objects' section of the Push component. In contrast, the Pull component requires an additional 'FilterByBHoMType' component, as well as a 'Type' component corresponding to the BHoM Type that is intended to be pulled.  
+For both actions, an adapter is required; in this case, the RFEM6 Adapter. When performing a push, an additional push component is needed, whereas a pull operation requires a pull component. An example of a setup for both push and pull operations is illustrated below. The geometry intended for pushing should be input into the 'objects' section of the Push component. In contrast, the Pull component requires an additional 'FilterByBHoMType' component, as well as a 'Type' component corresponding to the BHoM Type that is intended to be pulled.  
 To initiate the process, simply activate both the Adapter and the Push/Pull component. 
 
 <div style="text-align:center">
@@ -77,6 +77,8 @@ In cases where the Panel outlines should be reinforced with Line support, Edges 
 
 ## Pushing/Pulling Loading
 
+### Two Stage Push
+
 ### a
 
 ### b
@@ -87,7 +89,7 @@ In cases where the Panel outlines should be reinforced with Line support, Edges 
 
 # General Workflow
 
-## One Stage VS Two Stage Push
+
 
 
 
