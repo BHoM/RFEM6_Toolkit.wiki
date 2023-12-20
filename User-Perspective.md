@@ -142,10 +142,12 @@ Note in in order to work with GeometricalLineLoads in combination with the RFEM6
 
 #### Line Load (Non Free)
 Blah blah!
+
 <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/9c3fb167-4428-4dde-98f7-535d1f6e333c" width="350">
 
 
 Ladida
+
 <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/ccc1154d-e249-4814-807f-1086cea3be15" width="350">
 <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/bb55074a-c96e-4f48-af8f-7f621a27b5bd" width="350">
 
