@@ -80,7 +80,7 @@ In cases where the Panel outlines should be reinforced with Line support, Edges 
 ### Two Stage Push
 
 ### Load Case
-
+%lafa
 ### Point Load
 
 ### Bar Load
