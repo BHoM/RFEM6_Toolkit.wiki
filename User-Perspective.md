@@ -123,10 +123,10 @@ Moreover, the definition of Point Loads requires a 'LoadCase' and a 'BHoMGroup' 
 ### Bar Load
 
 Bar Load Projected vs non projected in Z direction
-![image](https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/f1f382b5-a15c-4959-a576-5c6a4626ae8a)
-![image](https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/108fdaa2-dd3a-486e-8570-e7029d6abf04)
-<img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/f1f382b5-a15c-4959-a576-5c6a4626ae8a" width="100">
-<img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/108fdaa2-dd3a-486e-8570-e7029d6abf04" width="100">
+
+<img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/108fdaa2-dd3a-486e-8570-e7029d6abf04" width="250">
+<img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/f1f382b5-a15c-4959-a576-5c6a4626ae8a" width="250">
+
 ### Line Load
 
 ### Area Load
