@@ -175,7 +175,20 @@ An example of a setup for an 'AreaUniformlyDistributedLoad' is shown in the imag
 # Good to know 💡
 
 ## Summary Load Features
+Ass it is easy to lose track of the differnt specific features of the differnt Load types here a table with a brief suppery. 
+
+| Name/Type   | M/F Mixed  |  X,Y,Z Parallel  | Trapez. Option | UDL         | Uses Fragments |
+|:------------|:-----------|:-----------|:--------------|:------------|:---------------|
+| Point Load  | ✓          | ✗          | ✗             | ✗           | ✗              |
+| Bar Load    | ✗          | ✓          | ✗             | ✓           | ✗              |
+| Line Load   | ✗          | ✓          | ✓             | ✓           | ✓              |
+| Area Load   | ✗          | ✓          | ✗             | ✓           | ✗              |
+
+
 ## About BHoM Class Names
+As the namein for the differnt classes for geometry can bet a little confusing this table can help you keep track of the nameing. The row 'Semantic' is supposed to give information about the rows contend while the maintaining cells give the BHoM Class which has been used to define this Object or what the 
+correspoinding RFEM6 Type might be.   
+
 ## General
 
 
