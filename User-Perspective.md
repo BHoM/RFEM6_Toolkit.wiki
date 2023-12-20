@@ -113,7 +113,7 @@ Below is a table showing the corresponding Load Cases between BHoM and RFEM6:
 When Pushing 
 
 <div style="text-align:center">
-    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/ede80d29-bbb9-47b4-9b43-c544d7947cf5" width="1000">
+    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/ede80d29-bbb9-47b4-9b43-c544d7947cf5" width="500">
 </div>
 
 
