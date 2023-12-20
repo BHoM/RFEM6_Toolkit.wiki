@@ -122,7 +122,9 @@ Moreover, the definition of Point Loads requires a 'LoadCase' and a 'BHoMGroup' 
 
 ### Bar Load
 
-Bar Load Projected vs non projected in Z direction
+The process of defining Bar Loads in BHoM is quite similar to that of Point Loads (refer to the image below and compare with the previous section). However, there are some nuances in the definition of force and moment vectors. Currently, RFEM6 only accepts loads oriented parallel to the X, Y, or Z axis. Therefore, if loads in different directions are required, it would be necessary to deconstruct the force/moment vector into multiple vectors that meet this orientation criterion. Similar to Point Loads, it is also not possible to push Bar Loads that have both forces and moments attached to them. Presently, only uniformly distributed loads can be pushed.
+
+Upon closer examination of the definition of a Bar Load, which in BHoM is called 'BarUniformlyDistributedLoad', it can be observed that, as mentioned earlier, it appears very similar to the Point Load. However, it has additional inputs, of which 'axis' can currently be ignored. In contrast, the 'Projections' input allows the user to apply the load directly on the Bar in its corresponding orientation or in a projected manner (refer to the images below).
 
 <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/108fdaa2-dd3a-486e-8570-e7029d6abf04" width="500">
 <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/f1f382b5-a15c-4959-a576-5c6a4626ae8a" width="350">
