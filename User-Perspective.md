@@ -79,6 +79,12 @@ In cases where the Panel outlines should be reinforced with Line support, Edges 
 
 ### Two Stage Push
 
+
+<div style="text-align:center">
+    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/a0e2afcb-a5f0-4630-b728-5638b7b8b36b" width="1000">
+</div>
+
+
 ### Load Case
 
 When pushing Loads into RFEM6, the ability to push Load Cases is a critical feature. However, it's important to note that the definition of Load Cases in BHoM and the Load Case definition in RFEM do not align perfectly, meaning there isn't a direct one-to-one relationship between them (see images below)
