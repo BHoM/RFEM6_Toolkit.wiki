@@ -130,6 +130,11 @@ Upon closer examination of the definition of a Bar Load, which in BHoM is called
 <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/f1f382b5-a15c-4959-a576-5c6a4626ae8a" width="350">
 
 ### Line Load
+In RFEM6 atleas two kinds of Line Loads are defined. 'Line Loads' and 'Free Line Loads'. However, both types are always applied on atleas one Panel( or a line of a panel). 
+
+#### Line Load (Non Free)
+
+#### Free Line Loads
 
 ### Area Load
 
