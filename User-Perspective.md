@@ -110,7 +110,9 @@ Below is a table showing the corresponding Load Cases between BHoM and RFEM6:
 **Note:** When pushing Load Cases into RFEM, a 'Static Analysis Setting' will be created automatically. This setting is of the type 'Geometrically linear'.
 
 ### Point Load
-When Pushing 
+When defining Point Loads for pushing into RFEM6, there are several important considerations. Firstly, RFEM6 does not support Point Loads that apply both forces and moments to the same point. However, it is possible to push both by inputting vectors into the corresponding fields of the 'PointLoad' BHoM component (refer to the image below).
+
+Moreover, the definition of Point Loads requires a 'LoadCase' and a 'BHoMGroup' of the Node type, which hosts the Location(s) of the defined Node. As a practical tip, it can sometimes be beneficial to add only one node to each 'BHoMGroup'. This approach results in numerous 'BHoMGroups', each with a single referenced node, rather than one 'BHoMGroup' containing multiple referenced 'Nodes'. This method is demonstrated in the image below by simply grafting the element input of the 'BHoMGroup'. 
 
 <div style="text-align:center">
     <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/ede80d29-bbb9-47b4-9b43-c544d7947cf5" width="500">
