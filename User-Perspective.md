@@ -100,6 +100,7 @@ Below you a table with the matching Loadcases between BHoM and RFEM6 can be foun
 | Accidental             | Accidental Action     | Exact match    |
 | Prestress              | Prestress             | Exact match   |
 
+**Note:** When Pushing Load Cases into RFEM a 'Static Analysis Setting' will be created automatically. The analysis setting is of type 'Geometrically linear'.
 
 ### Point Load
 
