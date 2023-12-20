@@ -184,8 +184,8 @@ Ass it is easy to lose track of the differnt specific features of the differnt L
 | Line Load   | ✗          | ✓          | ✓             | ✓           | ✓              |
 | Area Load   | ✗*          | ✓†            | ✗             | ✓           | ✗              |
 
--  *  : [Area Load only allows Forces and does not support Moments]
--  †  : [AArea Load only permits force vectors to be parallel to the Z-axis.]
+-  *  : Area Load only allows Forces and does not support Moments
+-  †  : Area Load only permits force vectors to be parallel to the Z-axis.
 
 ## About BHoM Class Names
 Since the naming conventions for different geometry classes can sometimes be confusing, this table [here](https://github.com/BHoM/RFEM6_Toolkit/wiki/Feature-Overview) is designed, among other purposes, to help you keep track of them. The 'Semantic' row provides information about the content of each row, while the adjacent cells indicate the BHoM Class used to define each object, or the corresponding RFEM6 Type.
