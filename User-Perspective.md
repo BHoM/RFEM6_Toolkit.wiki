@@ -182,8 +182,10 @@ Ass it is easy to lose track of the differnt specific features of the differnt L
 | Point Load  | ✓          | ✗          | ✗             | ✗           | ✗              |
 | Bar Load    | ✗          | ✓          | ✗             | ✓           | ✗              |
 | Line Load   | ✗          | ✓          | ✓             | ✓           | ✓              |
-| Area Load   | ✗          | ✓          | ✗             | ✓           | ✗              |
+| Area Load   | ✗*          | ✓†            | ✗             | ✓           | ✗              |
 
+- ** *  **: [Additional info about Point Load...]
+- ** †  **: [Additional info about Bar Load...]
 
 ## About BHoM Class Names
 As the namein for the differnt classes for geometry can bet a little confusing this table can help you keep track of the nameing. The row 'Semantic' is supposed to give information about the rows contend while the maintaining cells give the BHoM Class which has been used to define this Object or what the 
