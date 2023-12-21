@@ -39,6 +39,8 @@ In the following sections, the objects covered are classified into two different
 ## Pushing/Pulling Geometry
 
 ### Push/Pull Process
+Before you get started please make sure that exactly one RFEM6 project has been opend. 
+
 
 For both actions, an adapter is required; in this case, the RFEM6 Adapter. When performing a push, an additional push component is needed, whereas a pull operation requires a pull component. An example of a setup for both push and pull operations is illustrated below. The geometry intended for pushing should be input into the 'objects' section of the Push component. In contrast, the Pull component requires an additional 'FilterByBHoMType' component, as well as a 'Type' component corresponding to the BHoM Type that is intended to be pulled.  
 To initiate the process, simply activate both the Adapter and the Push/Pull component. 
