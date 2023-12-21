@@ -184,7 +184,7 @@ Ass it is easy to lose track of the differnt specific features of the differnt L
 | Line Load   | ✗          | ✓          | ✓             | ✓           | ✓              |
 | Area Load   | ✗ *        | ✓†         | ✗             | ✓           | ✗              |
 
--  *  : Area Load only allows Forces and does not support Moments
+-  \*  : Area Load only allows Forces and does not support Moments
 -  †  : Area Load only permits force vectors to be parallel to the Z-axis.
 
 ## About BHoM Class Names
