@@ -25,7 +25,7 @@
 |:---|:---|:---|:---|:---|
 | Material| ISectionProperty| Section| Mainly focussin on Steel and Concrete | <ul><li>[x] Create</li><li>[x] Read  | 
 | Section Properties| ISectionProperty| Section| | <ul><li>[x] Create</li><li>[x] Read  | 
-| Surface Properties| ISurfaceProperty| Thickness| | <ul><li>[ ] Create</li><li>[x] Read |
+| Surface Properties| ISurfaceProperty| Thickness| | <ul><li>[x] Create</li><li>[x] Read |
 
 # Loading
 
@@ -33,7 +33,7 @@
 | Sematic |BHoM type | RFEM type | Notes | Implementation |
 |:---|:---|:---|:---|:---|
 | Load Case| Loadcase | Load Case| Comparing the BHoM LC with the RFEM6 LC ther is not 1:1 relationship between them. Users should be carfull when pushing Load case when it comes to imposed or snow loads.    | <ul><li>[x] Create</li><li>[x] Read  | 
-| Load Combination| LoadCombination| load_combination|   | <ul><li>[x] Create</li><li>[x] Read  | 
+| Load Combination| LoadCombination| load_combination|   | <ul><li>[ ] Create</li><li>[x] Read  | 
 
 ## Loads
 | Sematic |BHoM type | RFEM type | Notes | Implementation |
