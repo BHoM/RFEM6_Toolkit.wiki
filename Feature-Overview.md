@@ -25,7 +25,7 @@
 |:---|:---|:---|:---|:---|
 | Material| ISectionProperty| Section| Mainly focussin on Steel and Concrete | <ul><li>[x] Create</li><li>[x] Read  | 
 | Section Properties| ISectionProperty| Section| | <ul><li>[x] Create</li><li>[x] Read  | 
-| Surface Properties| ISurfaceProperty| Thickness| | <ul><li>[x] Create</li><li>[x] Read |
+| Surface Properties| ISurfaceProperty| Thickness| | <ul><li>[ ] Create</li><li>[x] Read |
 
 # Loading
 
@@ -41,4 +41,4 @@
 | Nodal Load| NodalLoad| Nodal Load| | <ul><li>[x] Create</li><li>[x] Read   | 
 | Line Load| GeometricalLineLoad | Free/Line Load| | <ul><li>[x] Create</li><li>[x] Read   | 
 |Bar Load| BarUniformlyDistributedLoad| Member Load| Applied loads need to be either in X,Y or Z direction | <ul><li>[x] Create</li><li>[x] Read  |
-| Area Load| AreaUniformlyDistributedLoad| Surface Load| | <ul><li>[] Create</li><li>[x] Read   | 
+| Area Load| AreaUniformlyDistributedLoad| Surface Load| | <ul><li>[x] Create</li><li>[x] Read   | 
