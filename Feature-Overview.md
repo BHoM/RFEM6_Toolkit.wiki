@@ -42,3 +42,5 @@
 | Line Load| GeometricalLineLoad | Free/Line Load| | <ul><li>[x] Create</li><li>[x] Read   | 
 |Bar Load| BarUniformlyDistributedLoad| Member Load| Applied loads need to be either in X,Y or Z direction | <ul><li>[x] Create</li><li>[x] Read  |
 | Area Load| AreaUniformlyDistributedLoad| Surface Load/Free Polygonal Loads| | <ul><li>[x] Create</li><li>[x] Read   | 
+
+# Results
