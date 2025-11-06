@@ -147,10 +147,10 @@ The image below illustrates the definition of a Free Line Load. The correspondin
 <img src="https://github.com/user-attachments/assets/2035de7a-42ac-45d0-866f-dc7c52debe1f" width="700">
 <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/f630923d-0ab6-42d1-9db9-f8abc3ec5fc3" width="400">
 
-Note that in order to work with GeometricalLineLoads in combination with the RFEM6_Toolkit, it is necessary to apply a Fragment to the Line Load. Please see [here](https://github.com/BHoM/RFEM6_Toolkit/wiki/User-Perspective#add-fragnent-to-geometricallineload) for more information. 
+Note that in order to work with GeometricalLineLoads in combination with the RFEM6_Toolkit, it is necessary to apply a Fragment to the Line Load (please see section 'Add Fragment to GeometricalLineLoad'). 
 
 #### Line Load (Non Free)
-The definition of a Line Load works similarly to that of a Free Line Load. The main difference is that it is not necessary to assign any Panel to the 'GeometricalLineLoad', and it is essential that the input of the location is a line located on the outline of a Panel. Except for this, the definition of the Line Load works analogously to that of a Free Line Load, which also includes the addition of a Fragment(see [here](https://github.com/BHoM/RFEM6_Toolkit/wiki/User-Perspective#add-fragnent-to-geometricallineload)).  
+The definition of a Line Load works similarly to that of a Free Line Load. The main difference is that it is not necessary to assign any Panel to the 'GeometricalLineLoad', and it is essential that the input of the location is a line located on the outline of a Panel. Except for this, the definition of the Line Load works analogously to that of a Free Line Load, which also includes the addition of a Fragment (please see section 'Add Fragment to GeometricalLineLoad').  
 
 <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/9c3fb167-4428-4dde-98f7-535d1f6e333c" width="350">
 
