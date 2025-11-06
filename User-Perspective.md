@@ -144,15 +144,16 @@ In RFEM6, at least two types of Line Loads are defined: 'Line Loads' and 'Free L
 #### Free Line Loads
 The image below illustrates the definition of a Free Line Load. The corresponding BHoM component representing Line Loads (Free or non-Free) is the 'GeometricalLineLoad'. In the case of Line Load, the RFEM6_Toolkit supports trapezoidal-shaped loads (where ForceA and ForceB, or Moments, differ in magnitude). As with the Bar Load, here too, Force or Moment vectors should always be parallel to the X, Y, or Z axis. Also, Moments and Vectors should not be combined in the same 'GeometricalLineLoad'. Note that the 'GeometricalLineLoad' also requires input objects. This is a 'BHoMGroup' of type 'IAreaElement' (Note: Not Type Panel!!!), representing the Panels on which the Load will be placed. This input is not mandatory; if objects are not defined, the load will simply be defined on all panels. In general, it is recommended to always define the corresponding Panels. 
 
-<img src="https://github.com/user-attachments/assets/2035de7a-42ac-45d0-866f-dc7c52debe1f" width="700">
+<img width="608" height="435" alt="image" src="https://github.com/user-attachments/assets/46ec53cf-9a88-45f1-9e14-d12c4f40b57d" />
+
 <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/f630923d-0ab6-42d1-9db9-f8abc3ec5fc3" width="400">
 
 Note that in order to work with GeometricalLineLoads in combination with the RFEM6_Toolkit, it is necessary to apply a Fragment to the Line Load (please see section 'Add Fragment to GeometricalLineLoad'). 
 
 #### Line Load (Non Free)
 The definition of a Line Load works similarly to that of a Free Line Load. The main difference is that it is not necessary to assign any Panel to the 'GeometricalLineLoad', and it is essential that the input of the location is a line located on the outline of a Panel. Except for this, the definition of the Line Load works analogously to that of a Free Line Load, which also includes the addition of a Fragment (please see section 'Add Fragment to GeometricalLineLoad').  
+<img src="https://github.com/user-attachments/assets/2035de7a-42ac-45d0-866f-dc7c52debe1f" width="700">
 
-<img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/9c3fb167-4428-4dde-98f7-535d1f6e333c" width="350">
 
 Below are two examples of pushed Line Loads: one with a trapezoidal load and one without.
 
@@ -167,7 +168,7 @@ An example of how this can be done is shown in the image below. In addition to t
 
 After assembling all components as illustrated below, the resulting IBHoMObject represents the modified 'GeometricalLineLoad' and can, if modeled correctly, be pushed into RFEM6.
 
-<img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/d9a42583-c0c4-4f7c-9591-8da4c433b1e3" width="500">
+<img width="1397" height="280" alt="image" src="https://github.com/user-attachments/assets/6581ef6c-c51e-4e10-9134-f1c07bc7e9be" />
 
 ### Area Load
 
@@ -175,7 +176,8 @@ The definition of area loads in BHoM is accomplished using the class 'AreaUnifor
 
 An example of a setup for an 'AreaUniformlyDistributedLoad' is shown in the image below. The setup appears very similar to previous load definitions. The pressure is a vector (currently, only vectors in the Z direction are supported). Load cases and objects are defined as previously seen, using a BHoMGroup of type 'IAreaElement'. The 'Axis' input can be ignored. The pushing of area loads can be performed as either projected or non-projected loads using a toggle button.
 
-<img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/cecc9845-2b7d-4bc1-90dd-ba69e82dbd7e" width="400">
+
+<img src="https://github.com/user-attachments/assets/89c7843e-0b1c-42aa-95b9-6e9c3faa6bb4" width="400">
 
 <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/515ec6a0-4bc0-41bd-b098-ec1bd9ef28a8" width="400">
 
@@ -189,7 +191,7 @@ Ass it is easy to lose track of the differnt specific features of the differnt L
 | Name/Type   | M/F Mixed  |  X,Y,Z Parallel  | Trapez. Option | UDL         | Uses Fragments |
 |:------------|:-----------|:-----------|:--------------|:------------|:---------------|
 | Point Load  | ✓          | ✗          | ✗             | ✗           | ✗              |
-| Bar Load    | ✗          | ✓          | ✗             | ✓           | ✗              |
+| Bar Load    | ✓           | ✗           | ✗             | ✓           | ✗              |
 | Line Load   | ✗          | ✓          | ✓             | ✓           | ✓              |
 | Area Load   | ✗*        | ✓†         | ✗             | ✓           | ✗              |
 
