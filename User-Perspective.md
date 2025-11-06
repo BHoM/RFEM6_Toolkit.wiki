@@ -190,7 +190,19 @@ Adding this attribute may trigger a warning (see the yellow-colored GH node belo
 
 ## Pull Results
 
+
 ### Nodal Results
+
+An example of how to pull Nodal results can be seen in the example below.  
+The NodeResultRequest requires the ResultType, while for now only NodeReaction has been defined.  
+
+It requires the Case, which refers to the LoadCase.  
+In addition to that, the corresponding Node object needs to be referenced by using the id of the corresponding object.  
+
+The pulled object now shows the forces and moments in the corresponding directions, plus object ids and the case id.  
+The timesteps, orientation and mode number are not used during the pull process.
+
+<img width="1047" height="613" alt="image" src="https://github.com/user-attachments/assets/5979e7f9-c2c6-4750-b36b-381a0aea0694" />
 
 
 ### Bar Result
