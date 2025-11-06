@@ -45,6 +45,6 @@
 
 # Results
 | Sematic |BHoM type |  Notes | Implementation |
-|:---|:---|:---|:---|:---|
+|:---|:---|:---|:---|
 |Nodal Results| NodeResultRequest| Applied loads need to be either in X,Y or Z direction | <ul><li>[x] Create</li><li>[x] Read  |
 | Bar Results| AreaUniformlyDistributedLoad|  | <ul><li>[x] Create</li><li>[x] Read   |
