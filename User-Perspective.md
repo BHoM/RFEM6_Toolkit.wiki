@@ -53,7 +53,7 @@ To initiate the process, simply activate both the Adapter and the Push/Pull comp
 When transferring points from BHoM into RFEM6, the appropriate BHoM object to use is Node. Nodes in BHoM not only contain attributes that describe geometrical properties, but also an attribute for nodal support. This support input is provided via an object of the type Constraint6DOF (see image below). If no support is required, you can simply omit the support input for the Nodes.
 
 <div style="text-align:center">
-    <img width="405" height="585" alt="image" src="https://github.com/user-attachments/assets/d68f1b70-e13e-41c5-9091-54010773a31b" />
+    <img width="660" height="295" alt="image" src="https://github.com/user-attachments/assets/ac7f45b5-99ef-4440-a14f-283885311f6f" />
 </div>
 
 
@@ -135,7 +135,7 @@ The process of defining Bar Loads in BHoM is quite similar to that of Point Load
 
 Upon closer examination of the definition of a Bar Load, which in BHoM is called 'BarUniformlyDistributedLoad', it can be observed that, as mentioned earlier, it appears very similar to the Point Load. However, it has additional inputs, of which 'axis' can currently be ignored. In contrast, the 'Projections' input allows the user to apply the load directly on the Bar in its corresponding orientation or in a projected manner (refer to the images below).
 
-<img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/108fdaa2-dd3a-486e-8570-e7029d6abf04" width="500">
+<img src="https://github.com/user-attachments/assets/65307e2b-793f-42f8-ad77-49d1e5a39141" width="400">
 <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/f1f382b5-a15c-4959-a576-5c6a4626ae8a" width="350">
 
 ### Line Load
