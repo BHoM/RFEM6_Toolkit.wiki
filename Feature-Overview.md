@@ -44,3 +44,5 @@
 | Area Load| AreaUniformlyDistributedLoad| Surface Load/Free Polygonal Loads| | <ul><li>[x] Create</li><li>[x] Read   | 
 
 # Results
+|Nodal Results| BarUniformlyDistributedLoad| Member Load| Applied loads need to be either in X,Y or Z direction | <ul><li>[x] Create</li><li>[x] Read  |
+| Bar Results| AreaUniformlyDistributedLoad| Surface Load/Free Polygonal Loads| | <ul><li>[x] Create</li><li>[x] Read   |
