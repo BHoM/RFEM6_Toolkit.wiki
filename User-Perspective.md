@@ -2,7 +2,7 @@
 
 Before starting to use the RFEM6_toolkit, a little preparation is required.
 
-1. BHoM Installation 
+1. [BHoM Installer](https://bhom.xyz/)
 
 2. Prepare RFEM6
 
@@ -17,18 +17,18 @@ The installation itself is quite straightforward. If open, please close all Exce
 Open RFEM6. Navigate to 'Options' > 'Program Options & Settings'.
 
 <div style="text-align:center">
-    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/4431a35b-9b07-49f4-a211-ab9110b0fb4f" width="300">
+    <img width="209" height="152" alt="image" src="https://github.com/user-attachments/assets/d2c57a21-fa01-42e0-b1e5-9103d7964d0d" />"
 </div>
+
+
+<img width="900" height="842" alt="image" src="https://github.com/user-attachments/assets/139c3514-af89-44d9-8858-8eec64ea878c" />
+
 
 
 The following window will appear. Under the 'Options' tab at the very bottom, you will find the 'WebService' section. Please select 'Start the server automatically with the application' and apply the changes.
 
 * :warning: This step might require administrative rights on your machine. :warning:  
 
-
-<div style="text-align:center">
-    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/12960917-c91b-4ee6-9378-4369dbf0ac1d" width="800">
-</div>
 
 # Current Capabilities 
 
@@ -46,14 +46,14 @@ For both actions, an adapter is required; in this case, the RFEM6 Adapter. When 
 To initiate the process, simply activate both the Adapter and the Push/Pull component. 
 
 <div style="text-align:center">
-    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/b72006f4-dfe7-4005-a62e-27e1f7f888f8" width="1000">
+    <img width="801" height="537" alt="image" src="https://github.com/user-attachments/assets/e36060a0-a084-4659-a66a-0761144499c5" />
 </div>
 
 ### Nodes + Nodal Supports
-When transferring points from BHoM into RFEM6, the appropriate BHoM object to use is 'Nodes.' Nodes in BHoM not only contain attributes that describe geometrical properties but also an attribute for Nodal Support. The input support is received from an object of the type 'Constraint6DOF' (see image below).
+When transferring points from BHoM into RFEM6, the appropriate BHoM object to use is Node. Nodes in BHoM not only contain attributes that describe geometrical properties, but also an attribute for nodal support. This support input is provided via an object of the type Constraint6DOF (see image below). If no support is required, you can simply omit the support input for the Nodes.
 
 <div style="text-align:center">
-    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/0cd90f95-5376-4dc9-ad5d-bdd2932b48b8" width="500">
+    <img width="405" height="585" alt="image" src="https://github.com/user-attachments/assets/d68f1b70-e13e-41c5-9091-54010773a31b" />
 </div>
 
 
@@ -61,10 +61,17 @@ When transferring points from BHoM into RFEM6, the appropriate BHoM object to us
 The transfer of lines into RFEM6 requires the use of BHoM objects of the type 'Edge.' Similar to Nodes, Edges have an attribute representing a geometrical component, in this case, a Curve, and a support. The process of defining Edges is analogous to that of Nodes. However, it's worth noting that only polylines, circles, or arcs can be pushed into RFEM6. Generally, Lines and Polylines are preferred over other curve types.
 
 <div style="text-align:center">
-    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/a42a2ba3-33d6-4b8d-9e5a-9ae45835d235" width="500">
+    <img width="606" height="537" alt="image" src="https://github.com/user-attachments/assets/4d08a03c-b0ab-44a0-a7aa-1025326eb2a3" />
 </div>
 
 ### Bar + Hinge + Nodal Support
+When creating BHoM Bars, they require an appropriate section. In the example below, this is a steel section from the internal BHoM datasets, although it is also possible to define custom sections.
+In addition to the section, Bars must be assigned a line—alternatively, they can be defined by specifying a start and end point.
+Releases define how Bars are connected and correspond to hinges in RFEM6.
+
+<div style="text-align:center">
+   <img width="1070" height="401" alt="image" src="https://github.com/user-attachments/assets/7c557987-240a-4c24-87a1-be94cfbee2db" />
+</div>
 
 ### Panel + Opening + Line Support
 When preparing a panel for pushing into RFEM6, this can be achieved by first defining its outlines. The 'property' parameter, which is an object itself, must also be defined. Currently, only properties of the 'ConstantThickness' type are supported. These properties additionally require a numerical value to define the panel thickness, as well as a material. It is possible to use a predefined BHoM dataset of different materials, although currently, only Concrete and Steel of different grades are supported.
@@ -73,7 +80,7 @@ In cases where the Panel outlines should be reinforced with Line support, Edges 
 
 
 <div style="text-align:center">
-    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/7777242e-0283-48d5-8074-ee6c63cb24ae" width="500">
+    <img width="666" height="317" alt="image" src="https://github.com/user-attachments/assets/750e53bf-e47c-480e-bf10-4a39d8c30bc6" />
 </div>
 
 
@@ -84,7 +91,7 @@ In cases where the Panel outlines should be reinforced with Line support, Edges 
 When pushing loads from BHoM into RFEM6, it's important to follow a specific pattern, slightly different from the standard push process, to ensure successful execution. This method can be referred to as a 'two-stage push', meaning that the push process is divided into two distinct stages. The first stage involves pushing geometric features, as discussed above. The second stage deals with pushing various Load Cases and Loads. An example of this two-stage push is illustrated in the image below. It's crucial to ensure that the first push always includes the geometry intended for RFEM6.
   
 <div style="text-align:center">
-    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/a0e2afcb-a5f0-4630-b728-5638b7b8b36b" width="1000">
+    <img width="673" height="637" alt="image" src="https://github.com/user-attachments/assets/c56afb30-1f47-4dee-a39c-9074fc520eba" />
 </div>
 
 
