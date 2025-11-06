@@ -12,7 +12,7 @@ To support different user needs, the wiki is divided into the following sections
 
 🔧 User Guide
 A hands-on guide for users working with the toolkit in Grasshopper and RFEM6.
-*  [User Guide](https://github.com/BHoM/RFEM6_Toolkit/wiki/User-Perspective)
+*  [User Guide](https://github.com/BHoM/RFEM6_Toolkit/wiki/User-Guide)
 
 📋 Feature Overview
 A summary of the key capabilities of the RFEM6_Toolkit.
