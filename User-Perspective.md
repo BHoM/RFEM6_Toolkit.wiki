@@ -170,7 +170,7 @@ After assembling all components as illustrated below, the resulting IBHoMObject 
 
 <img width="1397" height="280" alt="image" src="https://github.com/user-attachments/assets/6581ef6c-c51e-4e10-9134-f1c07bc7e9be" />
 
-### Area Load
+### Free Area Load
 
 The definition of area loads in BHoM is accomplished using the class 'AreaUniformlyDistributedLoad'. As the name suggests, it is currently only possible to push uniformly distributed area loads into RFEM6 using the toolkit.
 
@@ -181,7 +181,12 @@ An example of a setup for an 'AreaUniformlyDistributedLoad' is shown in the imag
 
 <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/515ec6a0-4bc0-41bd-b098-ec1bd9ef28a8" width="400">
 
+### Free Polygonal Load
+Free Polygonal Loads work almost exactly like the definition and push of Free Area Loads. The only difference is that an additional attribute must be added to the AreaUniformlyDistributedLoad BHoM object (see image below).
+This added attribute is a BHoM Polygon (BH.oM.Geometry.Polygon) object—note that it must not be a simple Grasshopper Polyline.
+Adding this attribute may trigger a warning (see the yellow-colored GH node below), but this should not affect your workflow.
 
+<img width="1209" height="503" alt="image" src="https://github.com/user-attachments/assets/373b0314-d8bb-4195-a174-bc716518b8ff" />
 
 # Good to know 💡
 
@@ -194,6 +199,8 @@ Ass it is easy to lose track of the differnt specific features of the differnt L
 | Bar Load    | ✓           | ✗           | ✗             | ✓           | ✗              |
 | Line Load   | ✗          | ✓          | ✓             | ✓           | ✓              |
 | Area Load   | ✗*        | ✓†         | ✗             | ✓           | ✗              |
+| Free Polygonal Load   | ✗*        | ✓†         | ✗             | ✓           | ✗              |
+
 
 -  \*  : Area Load only allows Forces and does not support Moments
 -  †  : Area Load only permits force vectors to be parallel to the Z-axis.
