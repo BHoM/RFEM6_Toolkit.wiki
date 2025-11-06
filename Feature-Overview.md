@@ -47,4 +47,4 @@
 | Sematic |BHoM Request Type|  Notes | Implementation |
 |:---|:---|:---|:---|
 |Nodal Results| NodeResultRequest| Only Node Reactions | <ul><li>[x] Read</li>  |
-| Bar Results| BarResultRequest|  | <ul><li>[x] Read</li>  |
+| Bar Results| BarResultRequest| ResultTypes for BarForce, BarDeformation, BarStress, BarStrain and BarDisplacement  | <ul><li>[x] Read</li>  |
