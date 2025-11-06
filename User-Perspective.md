@@ -124,7 +124,7 @@ When defining Point Loads for pushing into RFEM6, there are several important co
 Moreover, the definition of Point Loads requires a 'LoadCase' and a 'BHoMGroup' of the Node type, which hosts the Location(s) of the defined Node. As a practical tip, it can sometimes be beneficial to add only one node to each 'BHoMGroup'. This approach results in numerous 'BHoMGroups', each with a single referenced node, rather than one 'BHoMGroup' containing multiple referenced 'Nodes'. This method is demonstrated in the image below by simply grafting the element input of the 'BHoMGroup'. 
 
 <div style="text-align:center">
-    <img src="https://github.com/BHoM/RFEM6_Toolkit/assets/104030973/ede80d29-bbb9-47b4-9b43-c544d7947cf5" width="500">
+    <img width="1319" height="589" alt="image" src="https://github.com/user-attachments/assets/ac7f45b5-99ef-4440-a14f-283885311f6f" />
 </div>
 
 
