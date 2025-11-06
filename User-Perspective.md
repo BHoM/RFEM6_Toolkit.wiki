@@ -36,7 +36,7 @@ This section aims give an overview of the RFEM6_Toolkit's current capabilities, 
 
 In the following sections, the objects covered are classified into two different categories. The first category is Geometry, which includes geometrical features such as Nodes, Edges, and Members, along with the Properties necessary for defining these elements (Materials, Sections, Surface Properties), and Constraints (e.g., Nodal Supports, Line Support).
 
-## Pushing/Pulling Geometry
+## Pushing/Pulling Structural Elements
 
 ### Push/Pull Process
 Before you get started please make sure that exactly one RFEM6 project has been opend. 
@@ -84,7 +84,7 @@ In cases where the Panel outlines should be reinforced with Line support, Edges 
 </div>
 
 
-## Pushing/Pulling Loading
+## Pushing/Pulling Loads
 
 ### Two Stage Push
 
@@ -187,6 +187,12 @@ This added attribute is a BHoM Polygon (BH.oM.Geometry.Polygon) object—note th
 Adding this attribute may trigger a warning (see the yellow-colored GH node below), but this should not affect your workflow.
 
 <img width="1209" height="503" alt="image" src="https://github.com/user-attachments/assets/373b0314-d8bb-4195-a174-bc716518b8ff" />
+
+## Pull Results
+
+### Nodal Results
+
+### Bar Result
 
 # Good to know 💡
 
