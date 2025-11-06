@@ -192,7 +192,19 @@ Adding this attribute may trigger a warning (see the yellow-colored GH node belo
 
 ### Nodal Results
 
+
 ### Bar Result
+
+An example of how to pull Bar results can be seen in the example below.  
+Only the ResultTypes for BarForce, BarDeformation, BarStress, BarStrain and BarDisplacement have been implemented.  
+
+The Division input has no effect as the Adapter will use the RFEM6 default Division for the Bar.  
+
+The pulled result should now have components in each direction for forces and moments.  
+It has an attribute pointing to the object id and the position, where the position refers to the relative position on the corresponding Bar.  
+
+<img width="1235" height="341" alt="image" src="https://github.com/user-attachments/assets/e40a3f5b-9807-46f6-adf8-879ca81a2a5e" />
+
 
 # Good to know 💡
 
