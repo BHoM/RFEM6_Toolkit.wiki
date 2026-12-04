@@ -4,6 +4,8 @@ Welcome to the wiki for the RFEM6_Toolkit!
 The RFEM6_Toolkit is part of the [BHoM](https://bhom.xyz/documentation/) ecosystem and acts as an interface—an Adapter—between BHoM and the structural analysis software [RFEM6](https://www.dlubal.com/de/produkte/fem-statik-software-rfem/was-ist-rfem) (see als [here](https://github.com/Dlubal-Software)).
 Using Rhino Grasshopper as its user interface, BHoM allows users to develop parametric models in Grasshopper, leveraging its wide range of features, and transfer geometry directly into RFEM6.
 
+The toolkit supports **RFEM 6.15.x** through the Dlubal API II (gRPC).
+
 
 # About this Wiki
 This wiki is designed to guide users who want to apply the RFEM6_Toolkit in practical workflows.

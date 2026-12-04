@@ -6,28 +6,29 @@ Before starting to use the RFEM6_toolkit, a little preparation is required.
 
 2. Prepare RFEM6
 
-:warning: To effectively use the RFEM6_Toolkit, it is crucial to have access to both an RFEM6 license and a [WebService and API license](https://www.dlubal.com/en/solutions/online-services/webservice-and-api). Be aware that the RFEM6_Toolkit does NOT use the gRPC API provided by Dlubal. While it is possible to access the RFEM6 API to a certain extent with just a valid RFEM6 license, this would significantly limit the user in terms of the actions they can perform and the quantity of elements that can be pushed into RFEM6. :warning:
+:warning: The RFEM6_Toolkit supports **RFEM 6.15.x** and connects through the Dlubal API II (gRPC). You need an RFEM6 licence and a Dlubal API key. API access and the number of elements you can push depend on your licence. :warning:
+
+Earlier versions of the toolkit used the Dlubal Web Service API, which Dlubal no longer maintains ([transition notice](https://github.com/dlubal-software/Dlubal_CSharp_Client#important-notice-webservice-maintenance-and-dlubal-api-transition)). They are not supported by the current installer.
 
 ## BHoM Installation
-At this stage, the RFEM6_Toolkit is only available within the BHoM alpha version, which is only accessible internally at BH. To ensure that the RFEM6_Toolkit is available in your BHoM version, please make sure you are on the BHoM alpha version **231218_BuroHappold_BHoM_v7.0.alpha** or later. However, the RFEM6_Toolkit will presumably also be available within the BHoM beta version and will be freely available to those outside of BH by the end of February or beginning of March 2024.
-
-The installation itself is quite straightforward. If open, please close all Excel, Revit or Rhino windows and simply run the installer.
+Close all Excel, Revit and Rhino windows and run the [BHoM installer](https://bhom.xyz/).
 
 ## Prepare RFEM6
-Open RFEM6. Navigate to 'Options' > 'Program Options & Settings'.
 
-<div style="text-align:center">
-    <img width="209" height="152" alt="image" src="https://github.com/user-attachments/assets/d2c57a21-fa01-42e0-b1e5-9103d7964d0d" />"
-</div>
+### API key
+1. Generate an API key in the Dlubal Extranet under 'API & Cloud'.
+2. The first time an RFEM6 adapter is created, it writes a template file to `%LocalAppData%\Dlubal\api\config.ini` if the file does not exist.
+3. Open that file and paste your key after `default =`:
 
+```ini
+[api_keys]
+default = ak-...
+```
 
-<img width="900" height="842" alt="image" src="https://github.com/user-attachments/assets/139c3514-af89-44d9-8858-8eec64ea878c" />
+Leave the adapter's `apiKeyName` input empty to use the `default` entry, or add more named entries and pass the name to `apiKeyName`.
 
-
-
-The following window will appear. Under the 'Options' tab at the very bottom, you will find the 'WebService' section. Please select 'Start the server automatically with the application' and apply the changes.
-
-* :warning: This step might require administrative rights on your machine. :warning:  
+### API server
+Start RFEM6 and open the model you want to work with. RFEM6 starts its API server on port 9000, or on the next free port if 9000 is taken (for example by a second RFEM6 instance). The adapter searches ports 9000 to 9010 and connects to the first running RFEM6. If several instances are open, create the adapter with the `port` input set to the port RFEM6 reports.
 
 
 # Current Capabilities 
@@ -119,7 +120,7 @@ Below is a table showing the corresponding Load Cases between BHoM and RFEM6:
 **Note:** When pushing Load Cases into RFEM, a 'Static Analysis Setting' will be created automatically. This setting is of the type 'Geometrically linear'.
 
 ### Point Load
-When defining Point Loads for pushing into RFEM6, there are several important considerations. Firstly, RFEM6 does not support Point Loads that apply both forces and moments to the same point. However, it is possible to push both by inputting vectors into the corresponding fields of the 'PointLoad' BHoM component (refer to the image below).
+When defining Point Loads for pushing into RFEM6, input force and moment vectors into the corresponding fields of the 'PointLoad' BHoM component (refer to the image below). Both can be set on the same load. Point loads are always pushed in global axes.
 
 Moreover, the definition of Point Loads requires a 'LoadCase' and a 'BHoMGroup' of the Node type, which hosts the Location(s) of the defined Node. As a practical tip, it can sometimes be beneficial to add only one node to each 'BHoMGroup'. This approach results in numerous 'BHoMGroups', each with a single referenced node, rather than one 'BHoMGroup' containing multiple referenced 'Nodes'. This method is demonstrated in the image below by simply grafting the element input of the 'BHoMGroup'. 
 
@@ -131,7 +132,7 @@ Moreover, the definition of Point Loads requires a 'LoadCase' and a 'BHoMGroup' 
 
 ### Bar Load
 
-The process of defining Bar Loads in BHoM is quite similar to that of Point Loads (refer to the image below and compare with the previous section). However, there are some nuances in the definition of force and moment vectors. Currently, RFEM6 only accepts loads oriented parallel to the X, Y, or Z axis. Therefore, if loads in different directions are required, it would be necessary to deconstruct the force/moment vector into multiple vectors that meet this orientation criterion. Similar to Point Loads, it is also not possible to push Bar Loads that have both forces and moments attached to them. Presently, only uniformly distributed loads can be pushed.
+The process of defining Bar Loads in BHoM is quite similar to that of Point Loads (refer to the image below and compare with the previous section). RFEM6 member loads act in a single direction, so the adapter pushes each non-zero X, Y and Z component of the force and moment vectors as a separate member load. Presently, only uniformly distributed loads can be pushed.
 
 Upon closer examination of the definition of a Bar Load, which in BHoM is called 'BarUniformlyDistributedLoad', it can be observed that, as mentioned earlier, it appears very similar to the Point Load. However, it has additional inputs, of which 'axis' can currently be ignored. In contrast, the 'Projections' input allows the user to apply the load directly on the Bar in its corresponding orientation or in a projected manner (refer to the images below).
 
@@ -142,7 +143,7 @@ Upon closer examination of the definition of a Bar Load, which in BHoM is called
 In RFEM6, at least two types of Line Loads are defined: 'Line Loads' and 'Free Line Loads'. However, both types are always applied to at least one Panel (or a line of a panel).
 
 #### Free Line Loads
-The image below illustrates the definition of a Free Line Load. The corresponding BHoM component representing Line Loads (Free or non-Free) is the 'GeometricalLineLoad'. In the case of Line Load, the RFEM6_Toolkit supports trapezoidal-shaped loads (where ForceA and ForceB, or Moments, differ in magnitude). As with the Bar Load, here too, Force or Moment vectors should always be parallel to the X, Y, or Z axis. Also, Moments and Vectors should not be combined in the same 'GeometricalLineLoad'. Note that the 'GeometricalLineLoad' also requires input objects. This is a 'BHoMGroup' of type 'IAreaElement' (Note: Not Type Panel!!!), representing the Panels on which the Load will be placed. This input is not mandatory; if objects are not defined, the load will simply be defined on all panels. In general, it is recommended to always define the corresponding Panels. 
+The image below illustrates the definition of a Free Line Load. The corresponding BHoM component representing Line Loads (Free or non-Free) is the 'GeometricalLineLoad'. In the case of Line Load, the RFEM6_Toolkit supports trapezoidal-shaped loads (where ForceA and ForceB, or Moments, differ in magnitude). As with the Bar Load, each non-zero X, Y and Z component is pushed as a separate load. Free line loads carry forces only, so moments must not be set on a free 'GeometricalLineLoad'. Note that the 'GeometricalLineLoad' also requires input objects. This is a 'BHoMGroup' of type 'IAreaElement' (Note: Not Type Panel!!!), representing the Panels on which the Load will be placed. This input is not mandatory; if objects are not defined, the load will simply be defined on all panels. In general, it is recommended to always define the corresponding Panels. 
 
 <img width="608" height="435" alt="image" src="https://github.com/user-attachments/assets/46ec53cf-9a88-45f1-9e14-d12c4f40b57d" />
 
@@ -174,7 +175,7 @@ After assembling all components as illustrated below, the resulting IBHoMObject 
 
 The definition of area loads in BHoM is accomplished using the class 'AreaUniformlyDistributedLoad'. As the name suggests, it is currently only possible to push uniformly distributed area loads into RFEM6 using the toolkit.
 
-An example of a setup for an 'AreaUniformlyDistributedLoad' is shown in the image below. The setup appears very similar to previous load definitions. The pressure is a vector (currently, only vectors in the Z direction are supported). Load cases and objects are defined as previously seen, using a BHoMGroup of type 'IAreaElement'. The 'Axis' input can be ignored. The pushing of area loads can be performed as either projected or non-projected loads using a toggle button.
+An example of a setup for an 'AreaUniformlyDistributedLoad' is shown in the image below. The setup appears very similar to previous load definitions. The pressure is a vector. Each non-zero X, Y and Z component is pushed as a separate surface load. Load cases and objects are defined as previously seen, using a BHoMGroup of type 'IAreaElement'. The 'Axis' input can be ignored. The pushing of area loads can be performed as either projected or non-projected loads using a toggle button.
 
 
 <img src="https://github.com/user-attachments/assets/89c7843e-0b1c-42aa-95b9-6e9c3faa6bb4" width="400">
@@ -190,6 +191,7 @@ Adding this attribute may trigger a warning (see the yellow-colored GH node belo
 
 ## Pull Results
 
+:warning: Reading results is not available for RFEM 6.15 yet. The sections below describe the Web Service version of the toolkit and will be updated once results are migrated to the Dlubal API II. :warning:
 
 ### Nodal Results
 
@@ -223,17 +225,19 @@ It has an attribute pointing to the object id and the position, where the positi
 ## Summary Load Features
 Ass it is easy to lose track of the differnt specific features of the differnt Load types here a table with a brief suppery. 
 
-| Name/Type   | M/F Mixed  |  X,Y,Z Parallel  | Trapez. Option | UDL         | Uses Fragments |
+| Name/Type   | Forces and moments | Any direction | Trapez. Option | UDL         | Uses Fragments |
 |:------------|:-----------|:-----------|:--------------|:------------|:---------------|
-| Point Load  | ✓          | ✗          | ✗             | ✗           | ✗              |
-| Bar Load    | ✓           | ✗           | ✗             | ✓           | ✗              |
-| Line Load   | ✗          | ✓          | ✓             | ✓           | ✓              |
-| Area Load   | ✗*        | ✓†         | ✗             | ✓           | ✗              |
-| Free Polygonal Load   | ✗*        | ✓†         | ✗             | ✓           | ✗              |
+| Point Load  | ✓          | ✓          | ✗             | ✗           | ✗              |
+| Bar Load    | ✓          | ✓*         | ✗             | ✓           | ✗              |
+| Line Load   | ✓†         | ✓*         | ✓             | ✓           | ✓              |
+| Area Load   | ✗          | ✓*         | ✗             | ✓           | ✗              |
+| Free Polygonal Load   | ✗  | ✓*       | ✗             | ✓           | ✗              |
 
 
--  \*  : Area Load only allows Forces and does not support Moments
--  †  : Area Load only permits force vectors to be parallel to the Z-axis.
+-  \*  : Loads that are not parallel to X, Y or Z are pushed as one RFEM6 load per non-zero component.
+-  †  : Free line loads carry forces only. Non-free line loads can carry forces and moments.
+
+For the full list of supported objects and current limitations, see the [Feature Overview](https://github.com/BHoM/RFEM6_Toolkit/wiki/Feature-Overview).
 
 ## About BHoM Class Names
 Since the naming conventions for different geometry classes can sometimes be confusing, this table [here](https://github.com/BHoM/RFEM6_Toolkit/wiki/Feature-Overview) is designed, among other purposes, to help you keep track of them. The 'Semantic' row provides information about the content of each row, while the adjacent cells indicate the BHoM Class used to define each object, or the corresponding RFEM6 Type.
